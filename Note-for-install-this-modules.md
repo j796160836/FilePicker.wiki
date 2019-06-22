@@ -1,5 +1,3 @@
-# Note for install this modules
-
 This FilePicker module using Jitpack for release
 
 ### Installations
