@@ -1,6 +1,6 @@
-This FilePicker module using Jitpack for release
-
 ### Installations
+
+This FilePicker module using Jitpack for release
 
 1. Add it in your root build.gradle
 
